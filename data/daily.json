@@ -1750,13 +1750,13 @@
   },
   {
     "date": "2026-12-15",
-    "total": 0,
-    "hep-ph": 0,
-    "hep-ex": 0,
-    "hep-th": 0,
-    "nucl-th": 0,
-    "astro-ph.HE": 0,
-    "astro-ph.CO": 0,
-    "physics.ins-det": 0
+    "total": 1637,
+    "hep-ph": 44,
+    "hep-ex": 17,
+    "hep-th": 59,
+    "nucl-th": 9,
+    "astro-ph.HE": 25,
+    "astro-ph.CO": 27,
+    "physics.ins-det": 8
   }
 ]

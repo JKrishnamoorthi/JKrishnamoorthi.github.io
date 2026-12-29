@@ -1890,5 +1890,16 @@
     "astro-ph.HE": 0,
     "astro-ph.CO": 0,
     "physics.ins-det": 0
+  },
+  {
+    "date": "2026-12-28",
+    "total": 1329,
+    "hep-ph": 46,
+    "hep-ex": 14,
+    "hep-th": 51,
+    "nucl-th": 13,
+    "astro-ph.HE": 12,
+    "astro-ph.CO": 16,
+    "physics.ins-det": 4
   }
 ]
